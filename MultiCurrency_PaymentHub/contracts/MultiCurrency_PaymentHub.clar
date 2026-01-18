@@ -48,7 +48,6 @@
         registration-number: (string-ascii 100)
     }
 )
-
 ;; License Agreements
 (define-map licenses
     { license-id: uint }
