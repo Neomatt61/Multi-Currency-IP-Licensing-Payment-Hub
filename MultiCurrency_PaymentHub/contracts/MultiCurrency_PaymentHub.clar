@@ -403,7 +403,6 @@
         ))
     )
 )
-
 ;; Cancel license
 (define-public (cancel-license (license-id uint))
     (let
