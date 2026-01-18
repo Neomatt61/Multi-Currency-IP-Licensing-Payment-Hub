@@ -268,7 +268,6 @@
         (ok new-license-id)
     )
 )
-
 ;; Deposit funds to user balance
 (define-public (deposit-funds (currency (string-ascii 10)) (amount uint))
     (begin
