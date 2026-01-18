@@ -25,7 +25,6 @@
     { currency: (string-ascii 10) }
     { rate: uint, last-updated: uint }
 )
-
 ;; IP Assets Registry
 (define-map ip-assets
     { ip-id: uint }
