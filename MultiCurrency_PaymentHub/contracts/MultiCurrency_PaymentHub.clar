@@ -171,7 +171,6 @@
         ))
     )
 )
-
 ;; Register new IP asset
 (define-public (register-ip-asset 
     (title (string-utf8 256))
