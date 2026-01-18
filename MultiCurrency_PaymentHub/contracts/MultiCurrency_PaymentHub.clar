@@ -372,7 +372,6 @@
         (ok new-payment-id)
     )
 )
-
 ;; Withdraw funds
 (define-public (withdraw-funds (currency (string-ascii 10)) (amount uint))
     (let
