@@ -72,7 +72,6 @@
     { ip-id: uint, beneficiary: principal }
     { percentage: uint } ;; basis points (10000 = 100%)
 )
-
 ;; Payment history
 (define-map payment-records
     { payment-id: uint }
