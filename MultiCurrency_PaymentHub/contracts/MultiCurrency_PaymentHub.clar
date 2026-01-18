@@ -432,7 +432,6 @@
         (ok (var-set platform-fee-percentage new-fee))
     )
 )
-
 ;; Transfer IP ownership
 (define-public (transfer-ip-ownership (ip-id uint) (new-owner principal))
     (let
